@@ -45,6 +45,8 @@ class GitHubUsageNotification extends Notification
         })->implode(PHP_EOL);
 
         $content = <<<USAGE
+**Laravel PHP**
+
 **AI Credits**: $this->grossQuantity ($this->percentage %)
 **Cost**: $this->grossAmount
 
